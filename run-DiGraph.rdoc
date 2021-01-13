@@ -1,0 +1,60 @@
+create a directed weighted graph -
+  for example: we want graph named g:
+                 g = DiGraph()
+
+add nodes -
+  for example: we want to add node with key number 5:
+                 g.add_node(5)
+               we want to add node with key number 10 and position. pos includes 3 varibales in double type.
+                 pos = [3.5 , 24.7 , 0.0]
+                 g.add_node(5 , pos)
+               # note: key (positive int) is unic and trying to add two nodes with the same key, will add just the first node.
+
+add edges -
+  for example: we want to add edge from node with key number 5 and node with key number 10. we have to enter a positive weight of the edge.
+               in this case the weight = 3
+                 g.add_edge(5,10,3)
+               # node: can't update the weight of the edge. trying to add an existing edge will stay the edge in the same weight.
+
+remove node -
+  for example: we want to remove node with key number 5:
+                 g.remove_node(5)
+               # note: remove the node if it exist in the graph
+
+add edges -
+  for example: we want to remove edge from node with key number 5 and node with key number 10.
+                 g.remove_edge(5,10)
+               # node: can't remove edge that doesn't exist 
+
+get the number of nodes in the graph -
+  for example:
+                 g.e_size()
+
+get the number of edges in the graph -
+  for example:
+                 g.v_size()
+get the edges -
+  for example: we want the edges between each node in the graph
+                 g.get_all_v()
+
+get the edges which node is the src of them -
+  for example: we want the edges that node number 5 is the src of them:
+                 g.all_out_edges_of_node(5)
+
+get the edges which node is the destination of them -
+  for example: we want the edges that node number 5 is the destination of them:
+                 g.all_in_edges_of_node(5)
+
+get how much actions performed on the graph:
+  for example: 
+                 g.get_mc()
+
+
+
+
+
+
+
+
+
+
