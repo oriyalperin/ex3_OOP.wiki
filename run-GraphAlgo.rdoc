@@ -1,0 +1,31 @@
+create a GraphAlgo in order to do algrithems on Digraph graph -
+  for example: we want graphAlgo named ga:
+                 ga = GraphAlgo()
+               # note: if we will want to put a Digraph graph in this ga, we can do that only with the load_from_json function.
+               if we already have a DiGraph named 'g' to make on it algorithms:
+                 ga = GraphAlgo(g)
+               # note: in order to use the rest functions except of the load_from_json, we have to add DiGraph graph to our GraphAlgo object.
+
+save to json file the graph that GraphAlgo object include -
+  for example: we want to save in file named 'graph.json'
+                 ga.save_to_json('../graph.json')
+
+load from json file a graph into GraphAlgo object graph variable -
+  for example: we want to load a file named 'graph.json'
+                 ga.load_from_json('../graph.json')
+
+find the shortest path between two nodes and the distance of it -
+  for example: we want to find the shortest path between node number 5 and node number 10.
+                 ga.shortest_path(5,10)
+               # note: if there's a path- it will return 2 variables:first- the distance, second - the list of the nodes which presents the path
+               #       if there's no path ot the nodes aren't exit - return inf for the distance and an empty list
+
+find all the strongly connected components in the graph -
+  for example:
+                 ga.connected_components()
+               # note: return a list of lists which each of them includes all the nodes of component 
+
+find the strongly connected component of one node in the graph -
+  for example:  we want to find the component of node number 5.
+                 ga.connected_component(5)
+               # note: return a listincludes all the nodes of the given node component 
