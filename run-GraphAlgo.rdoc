@@ -18,7 +18,7 @@ find the shortest path between two nodes and the distance of it -
   for example: we want to find the shortest path between node number 5 and node number 10.
                  ga.shortest_path(5,10)
                # note: if there's a path- it will return 2 variables:first- the distance, second - the list of the nodes which presents the path
-               #       if there's no path ot the nodes aren't exit - return inf for the distance and an empty list
+               #       if there's no path ot the nodes aren't exist - return inf for the distance and an empty list
 
 find all the strongly connected components in the graph -
   for example:
